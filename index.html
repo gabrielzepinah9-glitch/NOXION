@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOXION • Dashboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="logo">N</div><div><b>NOXION</b><small>CONTROL PANEL</small></div></div>
+  <div class="nav-label">MENU PRINCIPAL</div>
+  <button class="nav active" data-page="dashboard">▦ <span>Dashboard</span></button>
+  <button class="nav" data-page="scripts">⌘ <span>Seus scripts</span></button>
+  <button class="nav" data-page="keys">⚿ <span>Keys</span></button>
+  <button class="nav" data-page="users">♙ <span>Usuários</span></button>
+  <button class="nav" data-page="bot">◈ <span>Bot Discord</span></button>
+  <button class="nav" data-page="activity">◷ <span>Atividades</span></button>
+  <div class="sidebar-bottom">NOXION <span>v1.0</span></div>
+</aside>
+<main class="main">
+<header><button class="mobile-menu" id="menu">☰</button><div><small>PAINEL DE CONTROLE</small><h1 id="heading">Dashboard</h1></div><div class="avatar">N</div></header>
+<section class="page" id="dashboard">
+  <div class="welcome"><div><p class="eyebrow">BEM-VINDO AO NOXION</p><h2>Seu painel, suas regras.</h2><p>Gerencie seus scripts e acompanhe seu projeto em um só lugar.</p></div><span class="status">● SISTEMA DEMO</span></div>
+  <div class="stats">
+    <article class="stat"><span>Scripts cadastrados</span><b id="scriptCount">0</b><small>Seus projetos</small></article>
+    <article class="stat"><span>Keys criadas</span><b id="keyCount">0</b><small>Armazenadas neste navegador</small></article>
+    <article class="stat"><span>Usuários</span><b>0</b><small>Prévia do painel</small></article>
+    <article class="stat"><span>Status do bot</span><b class="muted">Não conectado</b><small>Configure a integração depois</small></article>
+  </div>
+  <div class="panel"><div class="panel-head"><div><h3>Acesso rápido</h3><p>Escolha uma área para começar.</p></div></div><div class="quick">
+    <button data-go="scripts"><strong>＋</strong><b>Adicionar script</b><small>Cadastre um projeto</small></button>
+    <button data-go="keys"><strong>⚿</strong><b>Gerar Key demo</b><small>Crie uma chave de teste</small></button>
+    <button data-go="bot"><strong>◈</strong><b>Configurar bot</b><small>Veja os próximos passos</small></button>
+  </div></div>
+</section>
+<section class="page hidden" id="scripts"><div class="panel"><div class="panel-head"><div><h3>Seus scripts</h3><p>Cadastre e organize seus projetos.</p></div><button class="primary" id="addScript">＋ Novo script</button></div><div id="scriptsList" class="empty">Nenhum script cadastrado ainda.</div></div></section>
+<section class="page hidden" id="keys"><div class="panel"><div class="panel-head"><div><h3>Gerenciamento de Keys</h3><p>Gere chaves demonstrativas para testar a interface.</p></div><button class="primary" id="makeKey">＋ Gerar Key</button></div><div class="notice">Esta versão é apenas uma demonstração visual. As Keys ficam neste navegador e não protegem scripts. Para uso real, será necessário um servidor com banco de dados e validação segura.</div><div id="keysList" class="empty">Nenhuma Key gerada.</div></div></section>
+<section class="page hidden" id="users"><div class="panel"><h3>Usuários</h3><p class="sub">A gestão de usuários será conectada ao banco de dados na próxima etapa.</p><div class="empty">Nenhum usuário carregado.</div></div></section>
+<section class="page hidden" id="bot"><div class="panel"><h3>Bot Discord</h3><p class="sub">Prepare a integração do NOXION BOT.</p><div class="notice">Nunca coloque o token do bot neste site ou em arquivos públicos. A conexão real será feita por um servidor privado.</div><div class="formrow"><label>Nome do bot</label><input value="NOXION BOT" readonly></div><div class="formrow"><label>Estado</label><input value="Ainda não conectado" readonly></div><p class="sub">Próxima etapa: configurar comandos, permissões e hospedagem segura do bot.</p></div></section>
+<section class="page hidden" id="activity"><div class="panel"><h3>Atividades</h3><p class="sub">Eventos recentes do painel.</p><div id="activityList" class="empty">Nenhuma atividade ainda.</div></div></section>
+<footer>NOXION © 2026 <span>BLACK / GRAY INTERFACE</span></footer>
+</main></div><script src="app.js"></script></body></html>
